@@ -87,17 +87,19 @@ Reads a plain-Markdown wardrobe inventory and physical profile, then suggests ou
 
 ## How I Think About AI Agents
 
-**Cost is a design constraint, not an afterthought.**
-Every system I build has a fast path (Sonnet for edits and queries) and a slow path (Opus for full builds). Users see the cost tradeoff before committing.
+**Portable by Design.**
+I build systems that work with any model and don't lock you into a single app or vendor — swap the runtime, keep the logic.
 
+**Extensibility without complexity.**
+Adding a new skill is two steps: write a Markdown file, add one line to the router. No existing files need to change.
+
+**One Vault. Every Agent.**
+Everything lives in your Obsidian vault: plain Markdown files, no proprietary format, no cloud dependency. The agent remembers context across sessions through a structured cache — not because the model does, but because the system is designed to.
 **Agents should surface options, not make irreversible decisions.**
 Conflict resolution in the guard scheduler, flagging expired constraints in investment analysis — the agent presents choices, the human decides.
 
 **Privacy by default.**
 Sensitive data stays local or stays out of version control. The journal summarizer never calls an external API. Personal data files are always in `.gitignore`.
-
-**Extensibility without complexity.**
-Adding a new skill is two steps: write a Markdown file, add one line to the router. No existing files need to change.
 
 ---
 
