@@ -95,6 +95,7 @@ Adding a new skill is two steps: write a Markdown file, add one line to the rout
 
 **One Vault. Every Agent.**
 Everything lives in your Obsidian vault: plain Markdown files, no proprietary format, no cloud dependency. The agent remembers context across sessions through a structured cache — not because the model does, but because the system is designed to.
+
 **Agents should surface options, not make irreversible decisions.**
 Conflict resolution in the guard scheduler, flagging expired constraints in investment analysis — the agent presents choices, the human decides.
 
