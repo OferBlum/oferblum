@@ -18,16 +18,16 @@ This pattern has worked across domains from military logistics to equity researc
 
 ## Projects
 
-### [Guard Scheduler](https://github.com/oferblum/guard-scheduler)
+### [Guard Scheduler](https://github.com/OferBlum/guard-scheduler-agent)
 > AI agent for military guard duty scheduling
 
-Manages weekly 8-hour shift assignments for a 14-person unit — respecting rest rules, rotation cycles, temporary exemptions, and historical fairness (cumulative shift counts). Handles conflicts by surfacing options to the commander rather than making unilateral decisions.
+Manages weekly  shift assignments for a unit — respecting rest rules, rotation cycles, temporary exemptions, and historical fairness (cumulative shift counts). Handles conflicts by surfacing options to the commander rather than making unilateral decisions.
 
-`Claude Code` `Obsidian` `Skill-Router Pattern` `Hebrew`
+`Claude Code` `Obsidian` `Skill-Router Pattern` 
 
 ---
 
-### [AI Investment Agent](https://github.com/oferblum/investment-agent)
+### [AI Investment Agent](https://github.com/OferBlum/Investment-Agent)
 > Modular equity research and portfolio management agent
 
 Three modes on demand: quick price check, swing trade setup (6-month horizon), or full institutional-grade deep-dive (12-section report). Risk-based position sizing follows Minervini rules. Lazy-loads the right skill only when needed — a quick check doesn't cost the same as a research report.
@@ -36,7 +36,7 @@ Three modes on demand: quick price check, swing trade setup (6-month horizon), o
 
 ---
 
-### [Agentic Vault — Core Framework](https://github.com/oferblum/agentic-vault)
+### [Agentic Vault — Core Framework](https://github.com/OferBlum/private-obsidian-agent)
 > Personal knowledge base managed by an AI agent
 
 Implements the **Karpathy method** for LLM-managed wikis: every piece of external content becomes a structured, cross-linked wiki page. A `_cache.md` gives the agent instant session context without scanning the whole vault. Six specialized skills handle ingestion, resolution, querying, cross-linking, linting, and status reporting.
@@ -45,7 +45,7 @@ Implements the **Karpathy method** for LLM-managed wikis: every piece of externa
 
 ---
 
-### [LLM Wiki & YouTube Ingestion](https://github.com/oferblum/llm-wiki-youtube)
+### [LLM Wiki & YouTube Ingestion](https://github.com/OferBlum/llm-wiki-youtube-transcript)
 > Auto-converts YouTube videos into structured wiki pages
 
 Queue a URL → fetch transcript → agent compiles a wiki page with cross-links, updates the manifest and index, and logs the operation. Built on the same Karpathy-pattern vault, extended with a Python fetch layer.
@@ -54,7 +54,7 @@ Queue a URL → fetch transcript → agent compiles a wiki page with cross-links
 
 ---
 
-### [Automated Journal Summarizer](https://github.com/oferblum/automated-journaling)
+### [Automated Journal Summarizer](https://github.com/OferBlum/automated-private-journaling-agent)
 > Privacy-first journal summarization using a fully local model
 
 Scans Obsidian daily notes, strips frontmatter, sends entries to a local Ollama model, and saves a structured summary back to the vault. No API calls. No data leaves the machine. Configurable via a single Markdown file — no code changes needed to change the tone or structure of summaries.
@@ -63,7 +63,7 @@ Scans Obsidian daily notes, strips frontmatter, sends entries to a local Ollama 
 
 ---
 
-### [AI Personal Stylist Agent](https://github.com/oferblum/personal-stylist-agent)
+### [AI Personal Stylist Agent](https://github.com/OferBlum/personal-stylist-agent)
 > Wardrobe manager and outfit advisor
 
 Reads a plain-Markdown wardrobe inventory and physical profile, then suggests outfit combinations and identifies wardrobe gaps. Output is formatted for direct paste back into Obsidian notes. Same lazy-loading skill architecture — the stylist skill is only loaded when a styling request is made.
@@ -109,4 +109,4 @@ Technical Manager with experience in operational environments where scheduling, 
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/oferblum) · [Email](mailto:tblum@bamicrowaves.co.il)
+[LinkedIn](https://www.linkedin.com/in/עופר-בלום-12a326409 ) · [Email](mailto:oblum2206@gmail.com)
