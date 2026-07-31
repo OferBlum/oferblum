@@ -18,12 +18,12 @@ This pattern has worked across domains from military logistics to equity researc
 
 ## Projects
 
-### [Guard Scheduler](https://github.com/OferBlum/guard-scheduler-agent)
-> AI agent for military guard duty scheduling
+### [Agentic Vault — Core Framework](https://github.com/OferBlum/private-obsidian-agent)
+> Personal knowledge base managed by an AI agent
 
-Manages weekly  shift assignments for a unit — respecting rest rules, rotation cycles, temporary exemptions, and historical fairness (cumulative shift counts). Handles conflicts by surfacing options to the commander rather than making unilateral decisions.
+Implements the **Karpathy method** for LLM-managed wikis: every piece of external content becomes a structured, cross-linked wiki page. A `_cache.md` gives the agent instant session context without scanning the whole vault. Six specialized skills handle ingestion, resolution, querying, cross-linking, linting, and status reporting.
 
-`Claude Code` `Obsidian` `Skill-Router Pattern` 
+`Claude Code` `Obsidian` `Karpathy Method` `Knowledge Management`
 
 ---
 
@@ -36,12 +36,12 @@ Three modes on demand: quick price check, swing trade setup (6-month horizon), o
 
 ---
 
-### [Agentic Vault — Core Framework](https://github.com/OferBlum/private-obsidian-agent)
-> Personal knowledge base managed by an AI agent
+### [Guard Scheduler](https://github.com/OferBlum/guard-scheduler-agent)
+> AI agent for military guard duty scheduling
 
-Implements the **Karpathy method** for LLM-managed wikis: every piece of external content becomes a structured, cross-linked wiki page. A `_cache.md` gives the agent instant session context without scanning the whole vault. Six specialized skills handle ingestion, resolution, querying, cross-linking, linting, and status reporting.
+Manages weekly  shift assignments for a unit — respecting rest rules, rotation cycles, temporary exemptions, and historical fairness (cumulative shift counts). Handles conflicts by surfacing options to the commander rather than making unilateral decisions.
 
-`Claude Code` `Obsidian` `Karpathy Method` `Knowledge Management`
+`Claude Code` `Obsidian` `Skill-Router Pattern` 
 
 ---
 
