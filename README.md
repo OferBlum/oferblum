@@ -53,7 +53,7 @@ It helps me think, it doesn't decide for me. Not financial advice.
 
 I built a [guard duty scheduler](https://github.com/OferBlum/guard-scheduler-agent) that makes
 fair weekly shift schedules. It started as this prototype, and today I run a website based on it
-that I use for real.
+that I use for real and let my friends use it.
 
 **Tools:** AI · Obsidian · Python · Ollama · Hermes
 
